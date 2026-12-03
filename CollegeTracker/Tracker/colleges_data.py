@@ -52,5 +52,7 @@ US_COLLEGES = [
     "Tulane University", "University of Tulsa",
     "Bowling Green State University", "Kent State University", "University of Toledo",
     "Cleveland State University", "Wright State University", "Youngstown State University",
-    "Miami University", "Xavier University", "University of Dayton",
+    "Miami University", "Xavier University", "University of Dayton", "BYU"
 ]
+
+
